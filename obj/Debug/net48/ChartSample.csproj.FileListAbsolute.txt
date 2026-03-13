@@ -1,0 +1,11 @@
+C:\Users\Bora\Desktop\chart\bin\Debug\net48\ChartSample.exe.config
+C:\Users\Bora\Desktop\chart\bin\Debug\net48\ChartSample.exe
+C:\Users\Bora\Desktop\chart\bin\Debug\net48\ChartSample.pdb
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.csproj.AssemblyReference.cache
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.AssemblyInfoInputs.cache
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.AssemblyInfo.cs
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.csproj.CoreCompileInputs.cache
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.exe
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.pdb
+C:\Users\Bora\Desktop\chart\obj\Debug\net48\ChartSample.exe.config
